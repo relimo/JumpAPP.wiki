@@ -1,7 +1,7 @@
 # Team Page
 
 ## Team Members
- Chedvi Weiskof | elielieli148@gmail.com |hedvagu | | Efrat Lorentz | efratlorentz@gmail.com|effi-l | | chavi Lupianski | chavalopianski@hotmail.com|evelev | | Yaeli Heler | yaeliheller1@gmail.com |yaelihe | |  | relikalto@gmail.com |relimo |
+
 - [elishla](https://github.com/elishla) Elisheva Laufer
 - [relimo](https://github.com/relimo) Racheli Moses
 - [hedvagu](https://github.com/hedvagu) Chedvi Weiskof
@@ -9,7 +9,7 @@
 - [evelev](https://github.com/evelev) chavi Lupianski
 - [eyaelihe[team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)](https://github.com/yaelihe) Yaeli Heler
 
-<sup>1</sup>
+<sup></sup>
 
 ## Team Diversity
 We are a very interesting group. Some of us work, and some don't have any experience.

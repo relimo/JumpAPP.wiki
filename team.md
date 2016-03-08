@@ -4,11 +4,15 @@
  Chedvi Weiskof | elielieli148@gmail.com |hedvagu | | Efrat Lorentz | efratlorentz@gmail.com|effi-l | | chavi Lupianski | chavalopianski@hotmail.com|evelev | | Yaeli Heler | yaeliheller1@gmail.com |yaelihe | |  | relikalto@gmail.com |relimo |
 - [elishla](https://github.com/elishla) Elisheva Laufer
 - [relimo](https://github.com/relimo) Racheli Moses
+- [hedvagu](https://github.com/hedvagu) Chedvi Weiskof
+- [effi-l](https://github.com/effi-l)  Efrat Lorentz
+- [evelev](https://github.com/evelev) chavi Lupianski
+- [eyaelihe[team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)](https://github.com/yaelihe) Yaeli Heler
 
 <sup>1</sup>
 
 ## Team Diversity
-we are a very interesting group. Some of us work, and some don't have any experience.
+We are a very interesting group. Some of us work, and some don't have any experience.
 Some of us like to design pages, some are good in planning and managing and some are very creative. 
 ## Client
 

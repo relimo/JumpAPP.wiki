@@ -21,9 +21,9 @@ Some of us like to design pages, some are good in planning and managing and some
 
 ## Team Values
 
-0. A
-0. B
-0. C
+0. diligence
+0. excellence
+0. creativity
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)

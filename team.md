@@ -15,9 +15,10 @@
 We are a very interesting group. Some of us work, and some don't have any experience.
 Some of us like to design pages, some are good in planning and managing and some are very creative. 
 ## Client
-
+2 team members will be the client - Rachel and Elisheva
 ### Other stakeholders in the project
 - Course team
+- Gym manager
 
 ## Team Values
 
@@ -26,9 +27,9 @@ Some of us like to design pages, some are good in planning and managing and some
 0. creativity
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
+We discuss development at our [gitter channel](https://gitter.im/elishla/jump)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+our suggestions and bug report is [here:](https://github.com/relimo/JumpAPP/issues) 
 
 
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github

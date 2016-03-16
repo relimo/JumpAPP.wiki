@@ -5,31 +5,34 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.
+1.understanding the srs document
+2.gui design
 
 ### Initial Planning
+
+1.the client reports what exactly they want.
+2.part of the team will work on the gui and another part will work on formulating the srs and adding the requested charts. 
 
 ### Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| 1 | New Technology | High | Reading on the web, Presence and listening in the practice |
+| 2 | New Team | High | Good comunication |
 
 ## Development
 
 ### Tools
-
+mean stack
 ### Deployment
-
+github
 ### Version Control
-
+via github
 ### Coding Convention
-
+we desided a way of coding that shuld be homogeneous.
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+
 
 
 

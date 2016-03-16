@@ -29,7 +29,6 @@ Some of us like to design pages, some are good in planning and managing and some
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/elishla/jump)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 our suggestions and bug report is [here:](https://github.com/relimo/JumpAPP/issues) 
 
 

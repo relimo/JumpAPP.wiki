@@ -20,6 +20,6 @@
 ### Initial Test Plan
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
+- [Risk Management](https://github.com/relimo/JumpAPP/blob/master/%D7%A0%D7%99%D7%94%D7%95%D7%9C%20%D7%A1%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%9D.pdf)
 - [[user manual]]
 - [[SDS Review Summary]]

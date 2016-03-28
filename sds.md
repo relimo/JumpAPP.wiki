@@ -7,7 +7,7 @@
 ## UML Diagrams
 
 ### Deployment Diagrams
-
+[Deployment Diagram](https://github.com/relimo/JumpAPP/blob/master/DeploymentDiagram.png)
 ### CRC Cards & Class Diagrams
  [CRC Cards](https://github.com/relimo/JumpAPP/blob/master/CRC.pdf)
 [Class Diagram] (https://github.com/relimo/JumpAPP/blob/master/Diagram.png)

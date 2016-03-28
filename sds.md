@@ -10,6 +10,7 @@
 
 ### CRC Cards & Class Diagrams
  [CRC Cards](https://github.com/relimo/JumpAPP/blob/master/CRC.pdf)
+[Class Diagram] (https://github.com/relimo/JumpAPP/blob/master/Diagram.png)
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence

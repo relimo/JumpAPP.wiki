@@ -12,7 +12,7 @@
  [CRC Cards](https://github.com/relimo/JumpAPP/blob/master/CRC.pdf)
 [Class Diagram] (https://github.com/relimo/JumpAPP/blob/master/Diagram.png)
 ### Behaviour : Sequence and/or State Diagrams
-
+[Sequence Diagram](https://github.com/relimo/JumpAPP/blob/master/sequence1%20Diagram.png)
 ### Persistence
 
 ### Non-functional Requirements

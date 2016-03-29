@@ -20,13 +20,20 @@ In addition, this document contains Non-functional Requirements,  Persistence, R
 ## UML Diagrams
 
 ### Deployment Diagrams
+This diagram describes how the hardware devices are connected to our website 
+
 [Deployment Diagram](https://github.com/relimo/JumpAPP/blob/master/DeploymentDiagram.png)
 ### CRC Cards & Class Diagrams
+
+These cards demonstrate the main classes and the responsibilities of each one
+
 [CRC Cards](https://github.com/relimo/JumpAPP/blob/master/CRC.pdf)
 
+This diagram shows all the classes in the project with the connection between the classes and the accesses modifiers of each method or property.
+
 [Class Diagram] (https://github.com/relimo/JumpAPP/blob/master/Diagram.png)
-### Behaviour : Sequence and/or State Diagrams
-תרשים רצף מטרתו להראות את האינטרקציה בין הרכיבים השונים במערכת  בזמן דינמי כלשהו או בזמן ביצוע פעולות שונות
+### Behaviour : Sequence Diagrams
+תרשים רצף מטרתו להראות את האנטרקציה בין הרכיבים השונים במערכת  בזמן דינמי כלשהו או בזמן ביצוע פעולות שונות
 תרשים רצף בדיקת תפוסת מכשיר/שעור מתאר את התקשורת בין הרכיבים השונים של המערכת לקוח שרת ומערכת מרגע כניסת הלקוח למערכת ועד סיום הפעולה בהצלחה בו מקבל הלקוח את המידע הרצוי אודות תפוסת המכשיר/שעור
 תרשים הרצף רשום לשיעור מתאר את התקשורת בין הרכיבים לקוח שרת ומערכת מרגע כניסת הלקוח למערכת ועד סיום הפעולה בהצלחה בו הלקוח נרשם לשיעור
 תרשימי הרצף הנ"ל מתבססים על שני תרחישי השימוש הראשונים ומתבססים על הדרישות רישום לשיעור ומידע אודות תפוסת מכשיר/שעור רצוי

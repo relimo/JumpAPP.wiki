@@ -1,6 +1,10 @@
 # SDS - Software Design Specification
 
 ## Document Goals
+The goal of this following document is to specify and explain the design of our project- **"JumpApp"**-a website to gyms.
+The main purpose of this document is declaring our next steps and the way how exactly to do it. 
+There are some UML diagrams which help in understanding how to create and program our project.- There is a deploymet diagram, a class diagram- a very detailed one!, two sequence diagrams, and nice CRC cards.
+In addition, this document contains Non-functional Requirements,  Persistence, Risk Management etc...
 
 ### Main Product Features
 

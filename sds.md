@@ -6,8 +6,16 @@ The main purpose of this document is declaring our next steps and the way how ex
 There are some UML diagrams which help in understanding how to create and program our project.- There is a deploymet diagram, a class diagram- a very detailed one!, two sequence diagrams, and nice CRC cards.
 In addition, this document contains Non-functional Requirements,  Persistence, Risk Management and user manual.
 
-### Main Product Features
-## capabilities
+### Main Product Features and capabilities 
+||**Main ability**  |**Description**               | **Risks**                            |         
+| ----- | ------------ | ------------------------------ | ------------------------------------ | 
+|1|Watching general information  	| each user will be able to watch natural pages about the gym	|high|
+|2|Logging in	| a registered user will be able to login with his own user name and password	|high|
+|3|Watching personal information	| after logging in the user will be able to watch his private information	|high|
+|4|Registering to a lesson	|  a registered user will be able to register to a lesson only if the wanted lesson is not full               |high|
+|5|Deleting a lesson	|the user will be able to regret and delete a lesson which he was registered to it already      |high|
+|6|Making an appointment to a fitness guide	| the user will be able to make an appointment to a private lesson with a fitness guide |medium|
+|7|purchasing a subscription	| every user will be able to purchase a subscription via the site	|low|
 
 ## UML Diagrams
 
@@ -18,6 +26,11 @@ In addition, this document contains Non-functional Requirements,  Persistence, R
 
 [Class Diagram] (https://github.com/relimo/JumpAPP/blob/master/Diagram.png)
 ### Behaviour : Sequence and/or State Diagrams
+תרשים רצף מטרתו להראות את האינטרקציה בין הרכיבים השונים במערכת  בזמן דינמי כלשהו או בזמן ביצוע פעולות שונות
+תרשים רצף בדיקת תפוסת מכשיר/שעור מתאר את התקשורת בין הרכיבים השונים של המערכת לקוח שרת ומערכת מרגע כניסת הלקוח למערכת ועד סיום הפעולה בהצלחה בו מקבל הלקוח את המידע הרצוי אודות תפוסת המכשיר/שעור
+תרשים הרצף רשום לשיעור מתאר את התקשורת בין הרכיבים לקוח שרת ומערכת מרגע כניסת הלקוח למערכת ועד סיום הפעולה בהצלחה בו הלקוח נרשם לשיעור
+תרשימי הרצף הנ"ל מתבססים על שני תרחישי השימוש הראשונים ומתבססים על הדרישות רישום לשיעור ומידע אודות תפוסת מכשיר/שעור רצוי
+
 [Sequence Diagram](https://github.com/relimo/JumpAPP/blob/master/sequence1%20Diagram.png)
 ### Persistence
 Our project is based "MEAN STACK" technology so we will store the data in Mongo DB.

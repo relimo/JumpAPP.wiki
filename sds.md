@@ -20,6 +20,18 @@ In addition, this document contains Non-functional Requirements,  Persistence, R
 ### Behaviour : Sequence and/or State Diagrams
 [Sequence Diagram](https://github.com/relimo/JumpAPP/blob/master/sequence1%20Diagram.png)
 ### Persistence
+Our project is based "MEAN STACK" technology so we will store the data in Mongo DB.
+
+The main tables:
+
+**Customers**-טבלת לקוחות הכוללת לקוחות מנויים ולקוחות שאינם מנויים
+
+**Employees**-טבלת העובדים במכון הכוללת: שם, תז, תפקיד, טלפון
+
+**Lessons**-טבלת השיעורים המתקיימים בשבוע הקרוב לכל שיעור פירוט של שעה, תאריך, חדר ומדריך
+
+**LessonsOfCustomers**-טבלה המקשרת בין לקוחות לשיעורים שנרשמו אליהם
+
 
 ### Non-functional Requirements
 

@@ -34,6 +34,10 @@ The main tables:
 
 
 ### Non-functional Requirements
+* The site will be **comfortable** and **easy** to use
+* Each customer will have a unique **user name** and will choose his own **password**
+* The system of the site will response as **quickly** as possible
+* Using the site will be **free** of charge
 
 ### Initial Test Plan
 

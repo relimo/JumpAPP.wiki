@@ -3,7 +3,7 @@
 ## Document Goals
 The goal of this following document is to specify and explain the design of our project- **"JumpApp"**-a website to gyms.
 The main purpose of this document is declaring our next steps and the way how exactly to do it. 
-There are some UML diagrams which help in understanding how to create and program our project.- There is a deploymet diagram, a class diagram- a very detailed one!, two sequence diagrams, and nice CRC cards.
+There are some UML diagrams which help in understanding how to create and program our project.- There is a deployment diagram, a class diagram- a very detailed one!, two sequence diagrams, and nice CRC cards.
 In addition, this document contains Non-functional Requirements,  Persistence, Risk Management and user manual.
 
 ### Main Product Features and capabilities 
@@ -42,7 +42,7 @@ This diagram shows all the classes in the project with the connection between th
 ### Persistence
 Our project is based "MEAN STACK" technology so we will store the data in Mongo DB.
 
-The main tables:
+The main collections:
 
 **Customers**-טבלת לקוחות הכוללת לקוחות מנויים ולקוחות שאינם מנויים
 

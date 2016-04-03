@@ -15,7 +15,7 @@ For our full Licence information to our project:[Licence ](https://github.com/re
 Our code includes: [temp project](https://github.com/relimo/JumpAPP/tree/master/Temp_Project),
                    [controllers](https://github.com/relimo/JumpAPP/tree/master/controllers),
                    [images](https://github.com/relimo/JumpAPP/tree/master/images) - used in our project,                  
-                   [scripts](https://github.com/relimo/JumpAPP/tree/master/scripts) - for js documents, 
+                   [scripts](https://github.com/relimo/JumpAPP/tree/master/scripts) - for js documents,               
                    [views](https://github.com/relimo/JumpAPP/tree/master/views) - with our HTML pages.
 
 For checking our code, first download all code source needed, then it is recommended to check it on a few 

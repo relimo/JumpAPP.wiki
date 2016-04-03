@@ -12,6 +12,8 @@ The project was deployed by Microsoft Azure
 הוראות למתכנת
 
 ###  Backlog:
+[Product Backlog](https://github.com/relimo/JumpAPP/blob/master/%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%99%20%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9.pdf)
+
 The backlog products of the first iteration can be found [here](https://huboard.com/relimo/JumpAPP#/)
 
 ###  Iteration 1 planning:

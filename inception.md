@@ -1,10 +1,9 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+In the beginning of the project we use the Waterfall method and after that an Agile method (sprints)
 
 ### Initial Feature List
-
 1.understanding the srs document
 2.gui design
 
@@ -25,11 +24,11 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Tools
 mean stack
 ### Deployment
-github
+Azure
 ### Version Control
-via github
+git
 ### Coding Convention
-we desided a way of coding that shuld be homogeneous.
+we decided a way of coding that shuld be homogeneous.
 ### Initial Architecture
 
 

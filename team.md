@@ -9,10 +9,7 @@
 - [evelev](https://github.com/evelev) **mail:** chavalopianski@hotmail.com
 - [eyaelihe](https://github.com/yaelihe) **mail:** yaeliheller1@gmail.com
 
-https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg
-
-
-[team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)
+![team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)
 <sup></sup>
 
 ## Team Diversity

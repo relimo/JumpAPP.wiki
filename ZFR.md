@@ -14,5 +14,5 @@ The project was deployed by Microsoft Azure
 ###  Backlog:
 ------------------------להוסיף!
 ###  Iteration 1 planning:
-------------------------להוסיף!
+
 

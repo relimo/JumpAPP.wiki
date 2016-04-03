@@ -13,7 +13,9 @@ Developer Manual:
 As a developer you are authorized to view our full code [here](https://github.com/relimo/JumpAPP), edit and save.
 For our full Licence information to our project:[Licence ](https://github.com/relimo/JumpAPP/blob/master/LICENSE).
 Our code includes: [temp project](https://github.com/relimo/JumpAPP/tree/master/Temp_Project),
+
                    [controllers](https://github.com/relimo/JumpAPP/tree/master/controllers),
+
                    [images](https://github.com/relimo/JumpAPP/tree/master/images) - used in our project,                  
                    [scripts](https://github.com/relimo/JumpAPP/tree/master/scripts) - for js documents, 
                    [views](https://github.com/relimo/JumpAPP/tree/master/views) - with our HTML pages.

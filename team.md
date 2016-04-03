@@ -1,5 +1,5 @@
 # Team Page
-
+![team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)
 ## Team Members
 
 - [elishla](https://github.com/elishla) **mail:** elcae88@gmail.com
@@ -9,7 +9,6 @@
 - [evelev](https://github.com/evelev) **mail:** chavalopianski@hotmail.com
 - [eyaelihe](https://github.com/yaelihe) **mail:** yaeliheller1@gmail.com
 
-![team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)
 <sup></sup>
 
 ## Team Diversity

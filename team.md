@@ -2,13 +2,17 @@
 
 ## Team Members
 
-- [elishla](https://github.com/elishla) Elisheva Laufer
-- [relimo](https://github.com/relimo) Racheli Moses
-- [hedvagu](https://github.com/hedvagu) Chedvi Weiskof
-- [effi-l](https://github.com/effi-l)  Efrat Lorentz
-- [evelev](https://github.com/evelev) chavi Lupianski
-- [eyaelihe[team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)](https://github.com/yaelihe) Yaeli Heler
+- [elishla](https://github.com/elishla) **mail:** elcae88@gmail.com
+- [relimo](https://github.com/relimo) **mail:** relikalto@gmail.com
+- [hedvagu](https://github.com/hedvagu)  **mail:** elielieli148@gmail.com 
+- [effi-l](https://github.com/effi-l)  **mail:** efratlorentz@gmail.com
+- [evelev](https://github.com/evelev) **mail:** chavalopianski@hotmail.com
+- [eyaelihe](https://github.com/yaelihe) **mail:** yaeliheller1@gmail.com
 
+https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg
+
+
+[team](https://github.com/relimo/JumpAPP/blob/master/teamlogo.jpg)
 <sup></sup>
 
 ## Team Diversity
@@ -30,5 +34,4 @@ Some of us like to design pages, some are good in planning and managing and some
 We discuss development at our [gitter channel](https://gitter.im/elishla/jump)
 
 our suggestions and bug report is [here:](https://github.com/relimo/JumpAPP/issues) 
-
 

@@ -22,7 +22,8 @@ different browsers. On each browser to check the ability to browse between the d
 available buttons and check there respond... 
 Try to sign in as an employee, user and a membership.
 Test the "forgot password" ability.
-To view our bug page press [here]
+To view our [Product Backlog](         ) with all the done and undone tasks, including opened bugs- the ones that were dealt with already and the ones that were not dealt with yet. You could also edit there a new bug that was found.
+Our prototype is Git based.
 
 הוראות למשתמש
 הוראות למתכנת

@@ -24,6 +24,7 @@ Try to sign in as an employee, user and a membership.
 Test the "forgot password" ability.
 To view our [Product Backlog](         ) with all the done and undone tasks, including opened bugs- the ones that were dealt with already and the ones that were not dealt with yet. You could also edit there a new bug that was found.
 Our prototype is Git based.
+The first iteration we will mainly focus on the two basic parts of our project: prototype and databases.
 
 הוראות למשתמש
 הוראות למתכנת

@@ -12,7 +12,7 @@ The project was deployed by Microsoft Azure
 הוראות למתכנת
 
 ###  Backlog:
-------------------------להוסיף!
+The backlog products of the first iteration can be [found](https://huboard.com/relimo/JumpAPP#/) https://huboard.com/relimo/JumpAPP#/
 ###  Iteration 1 planning:
 
 

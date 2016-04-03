@@ -7,7 +7,7 @@ You can also pass between these pages.
 The project was deployed by Microsoft Azure
 
 ###  Documentation:
-------------------------להוסיף!
+user manual 
 הוראות למשתמש
 הוראות למתכנת
 

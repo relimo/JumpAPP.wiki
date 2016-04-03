@@ -22,12 +22,10 @@ different browsers. On each browser to check the ability to browse between the d
 available buttons and check there respond... 
 Try to sign in as an employee, user and a membership.
 Test the "forgot password" ability.
-To view our [Product Backlog](         ) with all the done and undone tasks, including opened bugs- the ones that were dealt with already and the ones that were not dealt with yet. You could also edit there a new bug that was found.
+To view our [Product Backlog](https://huboard.com/relimo/JumpAPP/) with all the done and undone tasks, including opened bugs- the ones that were dealt with already and the ones that were not dealt with yet. You could also edit there a new bug that was found.
 Our prototype is Git based.
 The first iteration we will mainly focus on the two basic parts of our project: prototype and databases.
 
-הוראות למשתמש
-הוראות למתכנת
 
 ###  Backlog:
 [Product Backlog](https://github.com/relimo/JumpAPP/blob/master/%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%99%20%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9.pdf)

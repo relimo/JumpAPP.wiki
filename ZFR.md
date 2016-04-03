@@ -7,7 +7,12 @@ You can also pass between these pages.
 The project was deployed by Microsoft Azure
 
 ###  Documentation:
-user manual 
+User Manual found [here](https://github.com/relimo/JumpAPP/wiki/user-manual)
+
+Developer Manual:
+
+
+
 הוראות למשתמש
 הוראות למתכנת
 

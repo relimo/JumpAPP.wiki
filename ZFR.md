@@ -35,3 +35,13 @@ The backlog products of the following iterations can be found [here](https://hub
 
 ###  Iteration 1 planning:
 In the first iteration we will focus on two basic parts of our project: prototype and databases. For the prototype we will create the outer graphical interface which will allows the customer to get an initial impression of the product. The interface will include  The continued work will be influenced by the customer feedback. The databases which will be built in this iteration are the basic and the essential ones for the next iterations: clients, lessons, lessonsOfClients, and also the registered lessons for a logged in client 
+
+###  Iteration 2 planning:
+In this iteration we continue working on the started project: <br>
+**adding more tables:**<br>
+Machines,Teachers,Contract_types<br>
+**creating more pages:**<br>
+RegisterUser,ChooseLesson,RegisterLesson,explain<br>
+**functionality:**<br>
+login-logout
+resoring forgetten password

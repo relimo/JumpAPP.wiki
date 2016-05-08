@@ -40,8 +40,8 @@ This diagram shows all the classes in the project with the connection between th
 
 [Sequence Diagram](https://github.com/relimo/JumpAPP/blob/master/sequence1%20Diagram.png)
 ### Persistence
-Our project is based "MEAN STACK" technology so we will store the data in Mongo DB.
-!!! We changed the plans, our project is going to be based on asp.net
+Our project is based "MEAN STACK" technology so we will store the data in Mongo DB.<br>
+!!! We changed the plans because lack of time we prefer to do our project in familiar technology, <br>so our project is going to be based on asp.net and SQL sever.
 
 The main collections:
 

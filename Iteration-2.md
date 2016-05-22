@@ -29,9 +29,11 @@ optional tests on the main tasks of this iteration:<br>
 
 
 
-###screenshot of the huboard in the end of this iteration
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/screensot%20after%201.png)
+###screenshot of the huboard before of this iteration
+![screenshot before](https://github.com/relimo/JumpAPP/blob/master/screensot%20after%201.png)
 
+###screenshot of the huboard in the end of this iteration
+![screenshot before]()
 
 
 ###conclusion of the iteration:

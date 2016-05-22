@@ -29,8 +29,18 @@ optional tests on the main tasks of this iteration:<br>
 -in the table "lessons_of_clients" this line was deleted.
 
 ###screenshot of the huboard in the end of this iteration
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/screenshot%20after%201.pdf)
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/screensot%20after%201.png)
 
+###conclusion of the iteration:
+As we can see in the screenshot above, all the tasks of iteration 1 were done, include the submition task which is circled with red and was assigned to Hadar (to check it)
+
+###Meeting and discussion summary, feedback of the customer:
+* We changed the original plans (-using MEAN STACK) because lack of time. We prefer to do our project in familiar    technology: so our project is going to be based on asp.net and SQL sever.
+* In order to prevent many problems of Visual Studio versions, we decided that everyone in the team must have visual studio 2012 or 2013.
+
+ 
+
+<br>There is still the **risk** that we won't manage to accomplish the project till the end of the semester (which is really very close...) so all the team **must be responsible and care about our project**: checking mails twice a day (at least), doing their tasks from the huboard not in the last moment...   
 ###  Iteration 2 planning:
 In next iteration we continue working on the started project: <br>
 **adding more tables:**<br>

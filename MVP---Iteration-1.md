@@ -28,6 +28,8 @@ optional tests on the main tasks of this iteration:<br>
 -this line will not be shown anymore<br> 
 -in the table "lessons_of_clients" this line was deleted.
 
+###screenshot of the huboard in the end of this iteration
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/screenshot%20after%201.pdf)
 
 ###  Iteration 2 planning:
 In next iteration we continue working on the started project: <br>

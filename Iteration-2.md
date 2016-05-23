@@ -1,13 +1,13 @@
 ###  Iteration 2 goals:
 
-*Registered user can log in to his account and to perform all functionality that exists in the website.  
-*Registered user can log out of his account.
-*Having an option to register to the website.
-*Having option to restore forgotten password of registered user by sending him an email.
-*Having option to choose a lesson according to date or type of lesson with link to the details of the lesson.
-*Having option to register to a lesson.
-*Performing to a logged-in client the lessons that he his registered for.
-*Having an option to read an explanation about every lesson in the Gym.
+- Registered user can log in to his account and to perform all functionality that exists in the website.  
+- Registered user can log out of his account.
+- Having an option to register to the website.
+- Having option to restore forgotten password of registered user by sending him an email.
+- Having option to choose a lesson according to date or type of lesson with link to the details of the lesson.
+- Having option to register to a lesson.
+- Performing to a logged-in client the lessons that he his registered for.
+- Having an option to read an explanation about every lesson in the Gym.
  
 
 ###Information about the tasks:
@@ -21,16 +21,16 @@ optional tests on the main tasks of this iteration:<br>
 1.<br> 
 **test:** register to a lesson <br> 
 **expected result:** <br>
--The registration is shown in the table LessonsOfClients.
--The registration is shown in the page "individual".
+-The registration is shown in the table LessonsOfClients.<br>
+-The registration is shown in the page "individual".<br>
 2.<br> 
 **test:** choose a lesson in order to register to it.<br> 
 **expected result:** The link of the lesson that was choosen will go to the right page <br> 
 3.<br> 
 **test:** press log in <br> 
 **expected result:**<br>
-- all lessoms that the client registered to will show 
-- a log out button will be shown 
+-all lessons that the client registered to will show <br>
+-a log out button will be shown <br>
 4.<br>
 **test:** press log out <br> 
 **expected result:** home page will be shown (not logged-in) <br>

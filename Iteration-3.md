@@ -53,4 +53,4 @@ optional tests on the main tasks of this iteration:<br>
 
 ###Meeting and discussion summary, feedback of the customer:<br>
 *We decided to find a solution to the different kinds of visual studio in order to synchronize all the works to a single projectand to be sure that each one know what should she do in the current itaration and to be sure that the tasks clear for every one.
-###Iteration 4 planning:<br>
+###[Iteration 4 planning](https://github.com/relimo/JumpAPP/wiki/Iteration-4)<br>

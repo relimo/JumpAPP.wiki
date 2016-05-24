@@ -40,14 +40,6 @@ As we can see in the screenshot above, all the tasks of iteration 1 were done, i
 * We changed the original plans (-using MEAN STACK) because lack of time. We prefer to do our project in familiar    technology: so our project is going to be based on asp.net and SQL sever.
 * In order to prevent many problems of Visual Studio versions, we decided that everyone in the team must have visual studio 2012 or 2013.
 
-###  Iteration 2 planning:
-In next iteration we continue working on the started project: <br>
-**adding more tables:**<br>
-Machines,Teachers,Contract_types<br>
-**creating more pages:**<br>
-RegisterUser,ChooseLesson,RegisterLesson,explain<br>
-**functionality:**<br>
-login-logout
-resoring forgetten password
+###  [Iteration 2 planning](https://github.com/relimo/JumpAPP/wiki/Iteration-2)<br> 
 
-[iteration 2 page](https://github.com/relimo/JumpAPP/wiki/Iteration-2)<br> 
+

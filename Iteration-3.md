@@ -6,35 +6,35 @@ client will know when his contract is going to expire<br>
 client should renew the contract<br>
 client will know a spare room in gym<br>
 ###Testing:<br>
-optional tests on the main tasks of this iteration:
-1.
-test: register to a lesson 
-expected result: 
--The registration is shown in the table LessonsOfClients.
--The registration is shown in the page "individual".
-2.
-test: choose a lesson in order to register to it.
-expected result: The link of the lesson that was choosen will go to the right page 
-3.
-test: press log in 
-expected result:
--all lessons that the client registered to will show 
--a log out button will be shown 
-4.
-test: press log out 
-expected result: home page will be shown (not logged-in) 
-5.
-test: press on forgot password 
-expected result: an email will be sent to the user 
-6.
-test: press on ourLessons in navbar 
-expected result: an explanation about this lesson will be shown 
-7.
-test: pressing on the link register from log-in page 
-expected result: A register page will be shown 
-8.
-test: pressing on the create user button 
-expected result: the new client will be added to table clients 
+optional tests on the main tasks of this iteration:<br>
+1.<br> 
+**test:** register to a lesson <br> 
+**expected result:** <br>
+-The registration is shown in the table LessonsOfClients.<br>
+-The registration is shown in the page "individual".<br>
+2.<br> 
+**test:** choose a lesson in order to register to it.<br> 
+**expected result:** The link of the lesson that was choosen will go to the right page <br> 
+3.<br> 
+**test:** press log in <br> 
+**expected result:**<br>
+-all lessons that the client registered to will show <br>
+-a log out button will be shown <br>
+4.<br>
+**test:** press log out <br> 
+**expected result:** home page will be shown (not logged-in) <br>
+5.<br>
+**test:** press on forgot password <br> 
+**expected result:** an email will be sent to the user <br>
+6.<br>
+**test:** press on ourLessons in navbar <br> 
+**expected result:** an explanation about this lesson will be shown <br>
+7.<br>
+**test:** pressing on the link register from log-in page <br> 
+**expected result:** A register page will be shown <br>
+8.<br>
+**test:** pressing on the create user button <br> 
+**expected result:** the new client will be added to table clients <br>
 
 
 ###Information about the tasks:

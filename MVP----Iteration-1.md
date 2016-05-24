@@ -49,3 +49,5 @@ RegisterUser,ChooseLesson,RegisterLesson,explain<br>
 **functionality:**<br>
 login-logout
 resoring forgetten password
+
+[iteration 2 page](https://github.com/relimo/JumpAPP/wiki/Iteration-2)<br> 

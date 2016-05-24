@@ -15,3 +15,9 @@ Testing:
 
 ###screenshot of the huboard in the end of this iteration
 ![screenshot after]()
+conclusion of the iteration:
+
+
+Meeting and discussion summary, feedback of the customer:
+*We decided to find a solution to the different kinds of visual studio in order to synchronize all the works to a single projectand to be sure that each one know what should she do in the current itaration and to be sure that the tasks clear for every one.
+Iteration 4 planning:

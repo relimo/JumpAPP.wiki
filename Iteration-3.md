@@ -8,13 +8,13 @@ client will know a spare room in gym<br>
 ###Testing:<br>
 optional tests on the main tasks of this iteration:<br>
 1.<br> 
-**test:** register to a lesson <br> 
+**test:** expire contract <br> 
 **expected result:** <br>
--The registration is shown in the table LessonsOfClients.<br>
--The registration is shown in the page "individual".<br>
+-The client get a massage that his contract is going to expire.<br>
+
 2.<br> 
-**test:** choose a lesson in order to register to it.<br> 
-**expected result:** The link of the lesson that was choosen will go to the right page <br> 
+**test:** list of teachers.<br> 
+**expected result:** The link of the navbar "teachers" will go to the right page <br> 
 3.<br> 
 **test:** press log in <br> 
 **expected result:**<br>

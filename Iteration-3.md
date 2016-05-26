@@ -16,26 +16,13 @@ optional tests on the main tasks of this iteration:<br>
 **test:** list of teachers.<br> 
 **expected result:** The link of the navbar "teachers" will go to the right page <br> 
 3.<br> 
-**test:** press log in <br> 
+**test:** encryption password <br> 
 **expected result:**<br>
--all lessons that the client registered to will show <br>
--a log out button will be shown <br>
-4.<br>
-**test:** press log out <br> 
-**expected result:** home page will be shown (not logged-in) <br>
-5.<br>
-**test:** press on forgot password <br> 
-**expected result:** an email will be sent to the user <br>
-6.<br>
-**test:** press on ourLessons in navbar <br> 
-**expected result:** an explanation about this lesson will be shown <br>
-7.<br>
-**test:** pressing on the link register from log-in page <br> 
-**expected result:** A register page will be shown <br>
-8.<br>
-**test:** pressing on the create user button <br> 
-**expected result:** the new client will be added to table clients <br>
+-all user names will not be shown un data-base <br>
 
+4.<br>
+**test:** register to a lesson <br> 
+**expected result:** client will get a massage if its ok or not <br>
 
 ###Information about the tasks:
 [Huboard](https://huboard.com/relimo/JumpAPP#/)<br>

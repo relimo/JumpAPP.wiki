@@ -4,7 +4,7 @@
 
 ###  Iteration 4 goals:
 * finish the project:
-close and arrange all the tiny things that haven't worked yet
+close and arrange all the tiny things that haven't worked yet<br>
 having a complete project without failing
 
 ###Information about the tasks:

@@ -34,7 +34,7 @@ optional tests on the main tasks of this iteration:<br>
 ![screenshot before](https://github.com/relimo/JumpAPP/blob/master/print1.png)
 
 ###screenshot of the huboard in the end of this iteration
-![screenshot after]()
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/iteration3.png)
 ###conclusion of the iteration:
 <br>There is still the **risk** that we won't manage to accomplish the project till the end of the semester (which is really very close...) so all the team **must be responsible and care about our project**: checking mails twice a day (at least), doing their tasks from the huboard not in the last moment... 
 

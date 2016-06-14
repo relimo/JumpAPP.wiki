@@ -1,10 +1,10 @@
 ###Iteration 3 planning:<br>
 ###Iteration 3 goals:<br>
-user should call and be in touch the gym<br>
-user should see the list of teachers in the gym<br>
-client will know when his contract is going to expire<br>
-client should renew the contract<br>
-client will know a spare room in gym<br>
+*user should call and be in touch the gym<br>
+*user should see the list of teachers in the gym<br>
+*client will know when his contract is going to expire<br>
+*client should renew the contract<br>
+*client will know a spare room in gym<br>
 ###Testing:<br>
 optional tests on the main tasks of this iteration:<br>
 1.<br> 
@@ -18,7 +18,7 @@ optional tests on the main tasks of this iteration:<br>
 3.<br> 
 **test:** encryption password <br> 
 **expected result:**<br>
--all user names will not be shown un data-base <br>
+-all user names will not be shown in the data-base <br>
 -the code will not be more than 7 digits<br>
 4.<br>
 **test:** register to a lesson <br> 
@@ -54,5 +54,5 @@ optional tests on the main tasks of this iteration:<br>
 
 
 ###Meeting and discussion summary, feedback of the customer:<br>
-*We decided to find a solution to the different kinds of visual studio in order to synchronize all the works to a single projectand to be sure that each one know what should she do in the current itaration and to be sure that the tasks clear for every one.
+*We decided to find a solution to the different kinds of visual studio in order to synchronize all the works to a single project and to be sure that each one know what should she do in the current itaration and to be sure that the tasks clear for every one.
 ###[Iteration 4 planning](https://github.com/relimo/JumpAPP/wiki/Iteration-4)<br>

@@ -1,10 +1,10 @@
 ###Iteration 3 planning:<br>
 ###Iteration 3 goals:<br>
-*user should call and be in touch the gym<br>
-*user should see the list of teachers in the gym<br>
+* user should call and be in touch the gym<br>
+* user should see the list of teachers in the gym<br>
 *client will know when his contract is going to expire<br>
-*client should renew the contract<br>
-*client will know a spare room in gym<br>
+* client should renew the contract<br>
+* client will know a spare room in gym<br>
 ###Testing:<br>
 optional tests on the main tasks of this iteration:<br>
 1.<br> 

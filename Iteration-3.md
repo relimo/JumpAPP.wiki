@@ -23,8 +23,21 @@ optional tests on the main tasks of this iteration:<br>
 4.<br>
 **test:** register to a lesson <br> 
 **expected result:** client will get a massage if its ok or not <br>
-
-
+5.<br> 
+**test:** table of teachers <br> 
+**expected result:**<br>
+-the table will open correctly <br>
+-the relevant deatails will be shown in the table <br>
+6.<br> 
+**test:** table of machines <br> 
+**expected result:**<br>
+-the table will open correctly <br>
+-the relevant deatails will be shown in the table <br>
+7.<br> 
+**test:** table of rooms <br> 
+**expected result:**<br>
+-the table will open correctly <br>
+-the relevant deatails will be shown in the table <br>
 ###Information about the tasks:
 [Huboard](https://huboard.com/relimo/JumpAPP#/)<br>
 [Issues](https://github.com/relimo/JumpAPP/issues)<br>

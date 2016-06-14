@@ -19,10 +19,11 @@ optional tests on the main tasks of this iteration:<br>
 **test:** encryption password <br> 
 **expected result:**<br>
 -all user names will not be shown un data-base <br>
-
+-the code will not be more than 7 digits<br>
 4.<br>
 **test:** register to a lesson <br> 
 **expected result:** client will get a massage if its ok or not <br>
+
 
 ###Information about the tasks:
 [Huboard](https://huboard.com/relimo/JumpAPP#/)<br>

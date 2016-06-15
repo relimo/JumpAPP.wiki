@@ -89,5 +89,7 @@ Iteration Duration - each iteration took about less then two weeks, it was enoug
 Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
  - If there are things we should learn before comitting the changes.
 Iteration conclusion - helped us to plan our next iteration better, and learn from the good and  wrong in previous iterations.
+
+
 ###Project Reflection
 

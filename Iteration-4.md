@@ -73,3 +73,21 @@ We finished all the tasks of past iterations, and added more that were important
 
 [user manual](https://github.com/relimo/JumpAPP/wiki/user-manual)<br>
 
+###Team's Spirit
+
+At the beginning ,we have used the Code of Conduct for the project being at progress.
+We all believed in "if it ain't broke, don't fix it". The reason we think it is relevant here is because we need to do maximum work in minimum time. We make efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned. Moreover, we believe in "the idea is that quality does not necessarily increase with functionality", which reinforces the idea of prefer working and less quality instead of not working and more quality.
+Of course, we maintain on naming conversion, in order to make our code readable and understandable.
+
+###Developing Process
+
+The develop progress was divided into 4 iterations.
+
+Summary for all iterations:
+
+Iteration Duration - each iteration took about two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right).
+Number of iteration - the number of the iteration was enough (maybe one is extra), it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
+Summary-points - We set the points to a scala from 8 to 13 (random numbers): 8 for easy task, 10 for medium task and 13 for hard task. In that way we can manage our tasks by the time we have to spend for them, and the complexity of the tasks - If there are things we should learn before comitting the changes.
+Iteration conclusion - helped us to plan our next iteration better, and learn what we've done wrong in previous iterations.
+###Project Reflection
+

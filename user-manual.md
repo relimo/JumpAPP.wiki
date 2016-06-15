@@ -22,7 +22,7 @@ o	click "save" when you're done
 
 ##guidelines to a user (לקוח רגיל שאינו מנוי)</br>
 All you have to do is type our web site address on your browser.</br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)</br></br>
+</br>![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)</br></br>
 Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: contact us </br></br>
 ![screenshot after](https://github.com/relimo/JumpAPP/blob/master/contactUs.png)</br></br>
 gallery</br></br>

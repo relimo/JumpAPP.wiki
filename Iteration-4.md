@@ -19,33 +19,31 @@
 ###Testing
 optional tests on the main tasks of this iteration:<br>
 1.<br> 
-**test:** register to a lesson <br> 
+**test:** Employ cancels a lesson <br> 
 **expected result:** <br>
--The registration is shown in the table LessonsOfClients.<br>
--The registration is shown in the page "individual".<br>
+-when Customer wants to register to a lesson that one does not exist in the lesson list.<br>
 2.<br> 
-**test:** choose a lesson in order to register to it.<br> 
-**expected result:** The link of the lesson that was choosen will go to the right page <br> 
+**test:** Customer buys a contract.<br> 
+**expected result:** it will be shown in personal details that contract is in effect <br> 
 3.<br> 
-**test:** press log in <br> 
+**test:** adding a teacher to db <br> 
 **expected result:**<br>
--all lessons that the client registered to will show <br>
--a log out button will be shown <br>
+-in teachers list we see him and his duty and degree <br>
 4.<br>
-**test:** press log out <br> 
-**expected result:** home page will be shown (not logged-in) <br>
+**test:** Customer clicks to buy a contract<br> 
+**expected result:** He will get a list of option according to the types of contracts <br>
 5.<br>
-**test:** press on forgot password <br> 
-**expected result:** an email will be sent to the user <br>
+**test:** click list of teachers in navbar <br> 
+**expected result:** A list of all teachers in the gym will be shown <br>
 6.<br>
-**test:** press on ourLessons in navbar <br> 
-**expected result:** an explanation about this lesson will be shown <br>
+**test:** Click contact in contact page <br> 
+**expected result:** An email at the user will be opened with the address of the gym inside the mail <br>
 7.<br>
-**test:** pressing on the link register from log-in page <br> 
-**expected result:** A register page will be shown <br>
+**test:** Click show map <br> 
+**expected result:** An access roads to the gym with google maps will open<br>
 8.<br>
-**test:** pressing on the create user button <br> 
-**expected result:** the new client will be added to table clients <br>
+**test:** Click show history in users lesson page <br> 
+**expected result:** A list of all lessons user joined will show<br>
 
 
 

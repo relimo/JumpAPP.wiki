@@ -85,9 +85,9 @@ The develop progress was divided into 4 iterations.
 
 Summary for all iterations:
 
-Iteration Duration - each iteration took about two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right).
-Number of iteration - the number of the iteration was enough (maybe one is extra), it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
-Summary-points - We set the points to a scala from 8 to 13 (random numbers): 8 for easy task, 10 for medium task and 13 for hard task. In that way we can manage our tasks by the time we have to spend for them, and the complexity of the tasks - If there are things we should learn before comitting the changes.
-Iteration conclusion - helped us to plan our next iteration better, and learn what we've done wrong in previous iterations.
+Iteration Duration - each iteration took about less then two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right).
+Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
+ - If there are things we should learn before comitting the changes.
+Iteration conclusion - helped us to plan our next iteration better, and learn from the good and  wrong in previous iterations.
 ###Project Reflection
 

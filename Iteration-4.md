@@ -1,11 +1,11 @@
 ###  Iteration 4 goals:
 
-- Registered user can log in to his account and to perform all functionality that exists in the website.  
-- Registered user can log out of his account.
-- Having an option to register to the website.
-- Having option to restore forgotten password of registered user by sending him an email.
-- Having option to choose a lesson according to date or type of lesson with link to the details of the lesson.
-- Having option to register to a lesson.
+- Duty and degree of employ will be defined.  
+- Employ can cancel lessons, update information, confirm contract and put contract into effect.
+- Customer has the option to buy a new contract, by the types of contracts.
+- Having option to see a constant list of teachers.
+- Having an option to contact with the gym / open an email at the user with the address of the gym inside the mail.
+- .
 - Performing to a logged-in client the lessons that he his registered for.
 - Having an option to read an explanation about every lesson in the Gym.
  

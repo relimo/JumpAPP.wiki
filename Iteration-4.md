@@ -44,6 +44,9 @@ optional tests on the main tasks of this iteration:<br>
 8.<br>
 **test:** Click show history in users lesson page <br> 
 **expected result:** A list of all lessons user joined will show<br>
+9.<br>
+**test:** Click on articles in navbar <br> 
+**expected result:** An information page about the importance of the health, sport and exercise will be shown<br>
 
 
 

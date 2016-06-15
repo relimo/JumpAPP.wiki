@@ -85,9 +85,9 @@ The develop progress was divided into 4 iterations.
 
 Summary for all iterations:
 
-Iteration Duration - each iteration took about less then two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right).
+Iteration Duration - each iteration took about less then two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right) but with a lot of presher.
 Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
- - If there are things we should learn before comitting the changes.
+ - If there are things we should learn before committing the changes and not planning every iteration all together because it takes to much time and nut very useful.
 Iteration conclusion - helped us to plan our next iteration better, and learn from the good and  wrong in previous iterations.
 
 

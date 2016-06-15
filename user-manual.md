@@ -22,15 +22,15 @@ o	click "save" when you're done
 
 ##guidelines to a user (לקוח רגיל שאינו מנוי)</br>
 All you have to do is type our web site address on your browser.</br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)</br></br>
 Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: contact us </br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/contactUs.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/contactUs.png)</br></br>
 gallery</br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/gallery.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/gallery.png)</br></br>
 read about the gym</br> </br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/about.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/about.png)</br></br>
 regist to classes </br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/addNewLesson.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/addNewLesson.png)</br></br>
 and more.</br></br>
 
 ##guidelines to a membership (מנוי)</br>
@@ -39,12 +39,12 @@ Type our web site address on your browser.
 From the home page brows to the 'join our membership' page.
 There you will be asked to fill in personal information and payment details </br>
 After that you will be asked to choose a username and password</br></br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/register.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/register.png)</br></br>
 As a membership:</br></br
 From now on you will enter our web site with your username and password.</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/login.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/login.png)</br></br>
 As a signed in membership you can view your classes, your personal information and more</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/user's%20leesons.png)</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/user's%20leesons.png)</br></br>
 
 
 ### **3. Reporting bugs**

@@ -20,26 +20,6 @@ o	change the field as you want
 o	click "save" when you're done
 
 
-* guidelines to a fitnes guide
-At the first time you sign in: 
-•	choose the option of signing in as an employee.
-•	type your employee ID, user name and password
-Now you will be identified by our system a 'fitness guide' and you will be authorized to view all your classes, the number of registers to each class and your salary information- all within "jump app" site. You will also receive a password to enter the gyms Data-Base.
-You are authorized to view and change your personal information and your
-classes details.
-
-For changing your data information from the DB:
-•	enter the Data Base with your password
-•	choose the table you want to edit/change
-o	for changing personal information choose: PersonalInformation table
-o	for changing class information choose:
-ClassDetail table.
-•	for editing-
-o	press the button "edit"
-o	double clock the field you want to change
-o	change the field as you want
-o	click "save" when you're done
-
 * guidelines to a user (לקוח רגיל שאינו מנוי)
 All you have to do is type our web site address on your browser.
 Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: view gallery, read about the gym, regist to classes and more.

@@ -5,9 +5,9 @@
 - Customer has the option to buy a new contract, by the types of contracts.
 - Having option to see a constant list of teachers.
 - Having an option to contact with the gym / open an email at the user with the address of the gym inside the mail.
-- .
-- Performing to a logged-in client the lessons that he his registered for.
-- Having an option to read an explanation about every lesson in the Gym.
+- Having an option to Access roads to the gym with google maps.
+- Having the option to see history of lessons separated from list of future lessons .
+- Having the option to read information about the importance of the health, sport and exercise.
  
 
 ###Information about the tasks:

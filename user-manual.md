@@ -20,31 +20,31 @@ o	change the field as you want
 o	click "save" when you're done
 
 
-* guidelines to a user (לקוח רגיל שאינו מנוי)
-All you have to do is type our web site address on your browser.</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)
-Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: contact us </br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/contactUs.png)
-gallery</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/gallery.png)
-read about the gym</br> 
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/about.png)
-regist to classes </br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/addNewLesson.png)
-and more.</br>
+##guidelines to a user (לקוח רגיל שאינו מנוי)</br>
+All you have to do is type our web site address on your browser.</br></br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/home.png)</br>
+Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: contact us </br></br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/contactUs.png)</br>
+gallery</br></br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/gallery.png)</br>
+read about the gym</br> </br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/about.png)</br>
+regist to classes </br></br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/addNewLesson.png)</br>
+and more.</br></br>
 
-* guidelines to a membership (מנוי)
+##guidelines to a membership (מנוי)</br>
 To become a membership:</br>
 Type our web site address on your browser.
 From the home page brows to the 'join our membership' page.
 There you will be asked to fill in personal information and payment details </br>
-After that you will be asked to choose a username and password</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/register.png)
-As a membership:</br>
-From now on you will enter our web site with your username and password.
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/login.png)
+After that you will be asked to choose a username and password</br></br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/register.png)</br>
+As a membership:</br></br
+From now on you will enter our web site with your username and password.</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/login.png)</br>
 As a signed in membership you can view your classes, your personal information and more</br>
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/user's%20leesons.png)
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/user's%20leesons.png)</br>
 
 
 ### **3. Reporting bugs**

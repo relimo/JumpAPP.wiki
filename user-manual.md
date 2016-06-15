@@ -21,7 +21,8 @@ o	click "save" when you're done
 
 
 * guidelines to a user (לקוח רגיל שאינו מנוי)
-All you have to do is type our web site address on your browser.
+All you have to do is type our web site address on your browser.</br>
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/Screenshot%20(20).png)
 Once you're in "jump app"', from the home page you could brows through the different pages to get all needed information: view gallery, read about the gym, regist to classes and more.
 
 * guidelines to a membership (מנוי)

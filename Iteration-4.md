@@ -70,5 +70,5 @@ We did not finish all the tasks of iteration 2, we preferred to have a wiki page
 
 ###Manual:
 
-[user manual](https://huboard.com/relimo/JumpAPP#/)<br>
+[user manual](https://github.com/relimo/JumpAPP/wiki/user-manual)<br>
 

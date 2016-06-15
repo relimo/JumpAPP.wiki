@@ -57,7 +57,7 @@ optional tests on the main tasks of this iteration:<br>
 
 
 ###conclusion of the iteration:
-We did not finish all the tasks of iteration 2, we preferred to have a wiki page for the iteration, so the tables we wanted to add in this iteration we put in the next one.  
+We finished all the tasks of past iterations, and added more that were important for the perfection of the project.  
 <br>There is still the **risk** that we won't manage to accomplish the project till the end of the semester (which is really very close...) so all the team **must be responsible and care about our project**: checking mails twice a day (at least), doing their tasks from the huboard not in the last moment... 
 
 

@@ -93,3 +93,7 @@ Iteration conclusion - helped us to plan our next iteration better, and learn fr
 
 ###Project Reflection
 
+-We felt that the whole first half of the semester we where working on writing many pages and forms,<br>
+ and also when we already started to work on the project itself we yet had to write a page for each iteration and it took    a lot of time that we could of worked on the project itself a lot more.
+Its's very important to know how to do those forms, but if there would be less we would be able to  perform much more in our project.
+

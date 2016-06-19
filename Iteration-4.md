@@ -76,8 +76,8 @@ We finished all the tasks of past iterations, and added more that were important
 ###Team's Spirit
 
 At the beginning we would plan and divide tasks between us all together, that took a very long time, so we decided to change that way, and let two or three girls divide the tasks between the whole group.<br>
-All the time we remembered we need to do maximum work in minimum time. We made efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned.<br>   <br>
-This project was a great adventure for all of us, a group of six, where some are already working too, each one has times that are more busy for them, in those times we understood each other and took on ourselves more work to take off pressure from her.
+All the time we remembered we need to do maximum work in minimum time. We made efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned.<br> 
+This project was a great adventure for all of us, a group of six, where some are already working too, each one has times that are more busy for them, in those times we understood each other and took on ourselves more work to take off pressure from the who was very busy.
 
 ###Developing Process
 
@@ -85,9 +85,9 @@ The develop progress was divided into 4 iterations.
 
 Summary for all iterations:
 
-Iteration Duration - each iteration took about less then two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right) but with a lot of presher.
+Iteration Duration - each iteration took about less then two weeks, it was enough time to finish all iterations' tasks (it's all about manage your time right) but with a lot of presher, we could of used more time.<br>
 Number of iteration - the number of the iteration was enough, it enabled us to divide the main tasks into sub-tasks per iteration. Every iteration had a context, an unique milestone, that expresses a main idea in the project.
- - If there are things we should learn before committing the changes and not planning every iteration all together because it takes to much time and nut very useful.
+ - If there are things we should learn before committing the changes right after doing the change and not wait until we finish changing many things.
 Iteration conclusion - helped us to plan our next iteration better, and learn from the good and  wrong in previous iterations.
 
 

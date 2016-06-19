@@ -97,3 +97,8 @@ Iteration conclusion - helped us to plan our next iteration better, and learn fr
  and also when we already started to work on the project itself we yet had to write a page for each iteration and it took    a lot of time that we could of worked on the project itself a lot more.
 Its's very important to know how to do those forms, but if there would be less we would be able to  perform much more in our project.
 
+ - We learned a new language in the class - Angular and mongo db, we very much wanted to use it in our project.<br>
+But because it was so new for us, and we knew nothing about it before we where afraid that we will put in so much effort into learning it ant building the technical part of it, that we wont have enough time to finish iterations on time and even the project at all, so we decided to do the project in a language we know a little bit more, so we did it in c#.<br>
+We where very happy we did it because even that took so long and we could of used more time.
+
+ - 

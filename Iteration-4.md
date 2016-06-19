@@ -75,9 +75,9 @@ We finished all the tasks of past iterations, and added more that were important
 
 ###Team's Spirit
 
-At the beginning ,we have used the Code of Conduct for the project being at progress.
-We all believed in "if it ain't broke, don't fix it". The reason we think it is relevant here is because we need to do maximum work in minimum time. We make efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned. Moreover, we believe in "the idea is that quality does not necessarily increase with functionality", which reinforces the idea of prefer working and less quality instead of not working and more quality.
-Of course, we maintain on naming conversion, in order to make our code readable and understandable.
+At the beginning we would plan and divide tasks between us all together, that took a very long time, so we decided to change that way, and let two or three girls divide the tasks between the whole group.<br>
+All the time we remembered we need to do maximum work in minimum time. We make efforts to preserve the quality of code, but one way or the other we prefer to finish the work and do code refactoring in iteration 4 as planned.</br>
+This project was a great adventure for all of us, a group of six, where some are already working too, each one has times that are more busy for them, in those times we understood each other and took on ourselves more work to take off pressure from her.
 
 ###Developing Process
 

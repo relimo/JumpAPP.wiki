@@ -1,23 +1,25 @@
 
+
 ### **1. About JumpApp website**
 
 ### **2. How to use JumpApp website**
 * guidelines to the gym manager
-At the first time you sign in: 
-•	choose the option of signing in as an employee.
-•	type your employee ID, user name and password
+At the first time you sign in:<br> 
+•	choose the option of signing in as an employee.<br>
+•	type your employee ID, user name and password<br>
 Now you will be identified by our system as the 'gym manager' and you will be authorized to view anything on the gym site at any time and view your salary information- all within "jump app"'site. 
 and will receive a password to enter the gyms Data-Base.
 At the gym data base you will find full information about memberships, staff, prices, history, advertisement, ect.
+(https://github.com/relimo/JumpAPP/blob/master/workerOptions.png)
 
-For changing data information (prices, class info. …) from the DB:
-•	enter the Data Base with your password
-•	choose the table you want to edit/change from the existing table list
-•	for editing- 
-o	press the button "edit"
-o	double clock the field you want to change
-o	change the field as you want
-o	click "save" when you're done
+For changing data information (prices, class info. …) from the DB:<br>
+•	enter the Data Base with your password<br>
+•	choose the table you want to edit/change from the existing table list<br>
+•	for editing-<br> 
+o	press the button "edit"<br>
+o	double clock the field you want to change<br>
+o	change the field as you want<br>
+o	click "save" when you're done<br>
 
 
 ##guidelines to a user (לקוח רגיל שאינו מנוי)</br>

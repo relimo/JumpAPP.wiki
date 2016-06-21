@@ -10,7 +10,7 @@ At the first time you sign in:<br>
 Now you will be identified by our system as the 'gym manager' and you will be authorized to view anything on the gym site at any time and view your salary information- all within "jump app"'site. 
 and will receive a password to enter the gyms Data-Base.
 At the gym data base you will find full information about memberships, staff, prices, history, advertisement, ect.
-(https://github.com/relimo/JumpAPP/blob/master/workerOptions.png)
+![screen shot](https://github.com/relimo/JumpAPP/blob/master/workerOptions.png)
 
 For changing data information (prices, class info. …) from the DB:<br>
 •	enter the Data Base with your password<br>

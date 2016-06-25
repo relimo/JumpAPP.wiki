@@ -54,7 +54,7 @@ optional tests on the main tasks of this iteration:<br>
 ![screenshot before](https://github.com/relimo/JumpAPP/blob/master/beforIteration4.png)
 
 ###screenshot of the huboard in the end of this iteration
-![screenshot after](https://github.com/relimo/JumpAPP/blob/master/Screenshot%20(20).png)
+![screenshot after](https://github.com/relimo/JumpAPP/blob/master/after4.png)
 
 
 ###conclusion of the iteration:

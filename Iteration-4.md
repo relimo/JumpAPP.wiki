@@ -36,15 +36,9 @@ optional tests on the main tasks of this iteration:<br>
 **test:** click list of teachers in navbar <br> 
 **expected result:** A list of all teachers in the gym will be shown <br>
 6.<br>
-**test:** Click contact in contact page <br> 
-**expected result:** An email at the user will be opened with the address of the gym inside the mail <br>
-7.<br>
-**test:** Click show map <br> 
-**expected result:** An access roads to the gym with google maps will open<br>
-8.<br>
 **test:** Click show history in users lesson page <br> 
 **expected result:** A list of all lessons user joined will show<br>
-9.<br>
+7.<br>
 **test:** Click on articles in navbar <br> 
 **expected result:** An information page about the importance of the health, sport and exercise will be shown<br>
 
